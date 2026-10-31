@@ -5,7 +5,7 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "vite build",
+    "build": "vite build && for r in privacy-policy terms-conditions lightcomics lophorina; do cp docs/index.html docs/$r.html; done",
     "preview": "vite preview"
   },
   "dependencies": {
