@@ -8,6 +8,7 @@
       <nav class="nav-links" aria-label="Primary">
         <RouterLink to="/lightcomics" class="tab">LightComics</RouterLink>
         <RouterLink to="/lophorina" class="tab">Lophorina</RouterLink>
+        <RouterLink to="/workoutcast" class="tab">WorkoutCast</RouterLink>
       </nav>
     </header>
 

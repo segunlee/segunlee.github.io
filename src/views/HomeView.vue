@@ -1,5 +1,6 @@
 <script setup>
 import lophorinaPreview from '../assets/images/lophorina-en-1.png'
+import workoutCastIcon from '../assets/images/workoutcast-icon.png'
 
 const lightComicsIcon =
   'https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/47/d8/e3/47d8e3b5-c620-9a02-3baa-6fcc13fb3743/AppIcon-0-1x_U007emarketing-0-11-0-85-220-0.png/400x400bb.webp'
@@ -16,6 +17,7 @@ const lightComicsIcon =
       <div class="hero-actions">
         <RouterLink class="button primary" to="/lightcomics">View LightComics</RouterLink>
         <RouterLink class="button secondary" to="/lophorina">View Lophorina</RouterLink>
+        <RouterLink class="button secondary" to="/workoutcast">View WorkoutCast</RouterLink>
       </div>
     </div>
     <div class="hero-card fade-in">
@@ -64,6 +66,24 @@ const lightComicsIcon =
         <div class="hero-actions">
           <RouterLink class="button primary" to="/lophorina">Lophorina Overview</RouterLink>
           <a class="button secondary" href="https://github.com/segunlee/segunlee.github.io/releases/download/1.0.0/Lophorina.dmg" target="_blank" rel="noopener">Download</a>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="badge">iOS</div>
+        <div>
+          <img :src="workoutCastIcon" alt="WorkoutCast App Icon" width="88" height="88" style="border-radius: 20px" />
+        </div>
+        <h3>WorkoutCast</h3>
+        <p>Automatically shows your Apple Watch workouts in the iPhone Calendar app, synced across devices with iCloud. Everything stays on your device.</p>
+        <ul class="feature-list">
+          <li>Background calendar events when a workout finishes</li>
+          <li>Customizable event titles, history range, and workout filters</li>
+          <li>No server, ads, or tracking</li>
+        </ul>
+        <div class="hero-actions">
+          <RouterLink class="button primary" to="/workoutcast">Overview</RouterLink>
+          <RouterLink class="button secondary" to="/workoutcast-privacy">Privacy</RouterLink>
         </div>
       </article>
     </div>
