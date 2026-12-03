@@ -29,6 +29,7 @@ const screenshots = [
         all your devices.
       </p>
       <div class="hero-actions">
+        <a class="button primary" href="https://apps.apple.com/app/id6841232986" target="_blank" rel="noopener">Download on the App Store</a>
         <a class="button secondary" href="mailto:segunleedev@gmail.com">Contact</a>
         <RouterLink class="button secondary" to="/workoutcast-privacy">Privacy Policy</RouterLink>
       </div>

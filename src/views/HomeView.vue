@@ -83,6 +83,7 @@ const lightComicsIcon =
         </ul>
         <div class="hero-actions">
           <RouterLink class="button primary" to="/workoutcast">Overview</RouterLink>
+          <a class="button secondary" href="https://apps.apple.com/app/id6841232986" target="_blank" rel="noopener">App Store</a>
           <RouterLink class="button secondary" to="/workoutcast-privacy">Privacy</RouterLink>
         </div>
       </article>
